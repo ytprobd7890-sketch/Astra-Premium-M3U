@@ -1,6 +1,12 @@
 #EXTM3U
-# Astra server country: Bangladesh (BD) - 1 live entries
+# Astra server country: Bangladesh (BD) - 3 live entries
 # 🇧🇩 বাংলাদেশ (BD)
 #EXTINF:-1 group-title="🇧🇩 বাংলাদেশ (BD)" tvg-country="BD",BTV NEWS HD
 #EXTGRP:🇧🇩 বাংলাদেশ (BD)
 http://36.50.22.214:8000/play/a00a/index.m3u8
+#EXTINF:-1 group-title="🇧🇩 বাংলাদেশ (BD)" tvg-country="BD",LIFESTYLE HD
+#EXTGRP:🇧🇩 বাংলাদেশ (BD)
+http://36.50.22.214:8000/play/a00m/index.m3u8
+#EXTINF:-1 group-title="🇧🇩 বাংলাদেশ (BD)" tvg-country="BD",SANGSAD TV HD
+#EXTGRP:🇧🇩 বাংলাদেশ (BD)
+http://36.50.22.214:8000/play/a00b/index.m3u8
