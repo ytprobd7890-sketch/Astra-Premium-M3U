@@ -279,6 +279,8 @@ http://181.78.14.26:4000/play/a07a/index.m3u8
 http://181.78.14.26:4000/play/a06s/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - PASIONES HD",@DIG - PASIONES HD [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a03j/index.m3u8
+#EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - PLOUS TV HD",@DIG - PLOUS TV HD [181.78.14.26:4000]
+http://181.78.14.26:4000/play/a034/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - RCN HD2",@DIG - RCN HD2 [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a07m/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - RCN INT HD",@DIG - RCN INT HD [181.78.14.26:4000]
@@ -343,6 +345,8 @@ http://181.78.14.26:4000/play/a045/index.m3u8
 http://181.78.14.26:4000/play/a01x/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - TRO SD",@DIG - TRO SD [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a022/index.m3u8
+#EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - TV AGRO HD",@DIG - TV AGRO HD [181.78.14.26:4000]
+http://181.78.14.26:4000/play/a033/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - TELECAFE",@DIG - TELECAFE [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a021/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - TELEMEDELLIN HD",@DIG - TELEMEDELLIN HD [181.78.14.26:4000]
@@ -351,8 +355,6 @@ http://181.78.14.26:4000/play/a03m/index.m3u8
 http://181.78.14.26:4000/play/a03f/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - TELECARIBE",@DIG - TELECARIBE [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a01z/index.m3u8
-#EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - UNIVERSAL CHANNEL HD IN",@DIG - UNIVERSAL CHANNEL HD IN [181.78.14.26:4000]
-http://181.78.14.26:4000/play/a09q/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - USA HD IN",@DIG - USA HD IN [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a09p/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - ZOOM SD",@DIG - ZOOM SD [181.78.14.26:4000]
@@ -365,8 +367,14 @@ http://181.78.14.26:4000/play/a07p/index.m3u8
 http://181.78.14.26:4000/play/a03d/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - VPLUS TV SD",@DIG - VPLUS TV SD [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a01g/index.m3u8
+#EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="HOGARTV_SRT",HOGARTV_SRT [181.78.14.26:4000]
+http://181.78.14.26:4000/play/a0bi/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="@DIG - UNIVISION HD",@DIG - UNIVISION HD [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a07s/index.m3u8
+#EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="RUMBATV_SRT",RUMBATV_SRT [181.78.14.26:4000]
+http://181.78.14.26:4000/play/a0bg/index.m3u8
+#EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="TELENOSTALGIA_SRT",TELENOSTALGIA_SRT [181.78.14.26:4000]
+http://181.78.14.26:4000/play/a0bh/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="ZXA&E",ZXA&E [181.78.14.26:4000]
 http://181.78.14.26:4000/play/a0ai/index.m3u8
 #EXTINF:-1 group-title="181.78.14.26:4000" tvg-name="ZXAXN",ZXAXN [181.78.14.26:4000]
@@ -1229,8 +1237,6 @@ http://190.60.37.118:4000/play/a0bb
 http://190.60.37.118:4000/play/a0b0
 #EXTINF:-1 group-title="190.60.37.118:4000" tvg-name="DHE HD",DHE HD [190.60.37.118:4000]
 http://190.60.37.118:4000/play/a02d
-#EXTINF:-1 group-title="190.60.37.118:4000" tvg-name="DSPORTS",DSPORTS [190.60.37.118:4000]
-http://190.60.37.118:4000/play/a0ch
 #EXTINF:-1 group-title="190.60.37.118:4000" tvg-name="De PelŦcula",De PelŦcula [190.60.37.118:4000]
 http://190.60.37.118:4000/play/a0ar
 #EXTINF:-1 group-title="190.60.37.118:4000" tvg-name="Discovery Kids HD",Discovery Kids HD [190.60.37.118:4000]
@@ -1403,8 +1409,6 @@ http://190.108.83.69:8000/play/a07k/index.m3u8
 http://190.108.83.69:8000/play/a082/index.m3u8
 #EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="R Nex Tv",R Nex Tv [190.108.83.69:8000]
 http://190.108.83.69:8000/play/a06r/index.m3u8
-#EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="R PUCALLPA TV",R PUCALLPA TV [190.108.83.69:8000]
-http://190.108.83.69:8000/play/a05z/index.m3u8
 #EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="R UCAYALINA TV",R UCAYALINA TV [190.108.83.69:8000]
 http://190.108.83.69:8000/play/a060/index.m3u8
 #EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="R SELVATICA",R SELVATICA [190.108.83.69:8000]
@@ -1429,8 +1433,6 @@ http://190.108.83.69:8000/play/a074/index.m3u8
 http://190.108.83.69:8000/play/a03z/index.m3u8
 #EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="T NOVA TV",T NOVA TV [190.108.83.69:8000]
 http://190.108.83.69:8000/play/a07y/index.m3u8
-#EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="T PBO HD",T PBO HD [190.108.83.69:8000]
-http://190.108.83.69:8000/play/a05r/index.m3u8
 #EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="TCM",TCM [190.108.83.69:8000]
 http://190.108.83.69:8000/play/a00y/index.m3u8
 #EXTINF:-1 group-title="190.108.83.69:8000" tvg-name="TNT Novelas HD",TNT Novelas HD [190.108.83.69:8000]
@@ -1837,8 +1839,6 @@ http://45.185.163.75:8000/play/a0ee/index.m3u8
 http://45.185.163.75:8000/play/a06r/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Movistar Deportes",Movistar Deportes [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a0i9/index.m3u8
-#EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Multipremier",Multipremier [45.185.163.75:8000]
-http://45.185.163.75:8000/play/a0ci/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="NPY",NPY [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a05d/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="NTN24",NTN24 [45.185.163.75:8000]
@@ -1881,8 +1881,6 @@ http://45.185.163.75:8000/play/a0gw/index.m3u8
 http://45.185.163.75:8000/play/a04e/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="RHEMA TV",RHEMA TV [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a0cp/index.m3u8
-#EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="ROUGH",ROUGH [45.185.163.75:8000]
-http://45.185.163.75:8000/play/a0i0/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Panamericana",Panamericana [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a093/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="RPP",RPP [45.185.163.75:8000]
@@ -1935,16 +1933,12 @@ http://45.185.163.75:8000/play/a07h/index.m3u8
 http://45.185.163.75:8000/play/a0ft/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TD+HD CR",TD+HD CR [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a0fs/index.m3u8
-#EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TEEN",TEEN [45.185.163.75:8000]
-http://45.185.163.75:8000/play/a0hz/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TLC",TLC [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a01b/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TLC",TLC [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a0dh/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TNT HD",TNT HD [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a02b/index.m3u8
-#EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TNT Novelas",TNT Novelas [45.185.163.75:8000]
-http://45.185.163.75:8000/play/a0ec/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TNT Novelas HD",TNT Novelas HD [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a04c/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Studio Universal",Studio Universal [45.185.163.75:8000]
@@ -2015,8 +2009,6 @@ http://45.185.163.75:8000/play/a0bv/index.m3u8
 http://45.185.163.75:8000/play/a04z/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Tooncast",Tooncast [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a01f/index.m3u8
-#EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="TyC",TyC [45.185.163.75:8000]
-http://45.185.163.75:8000/play/a06d/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="UNE TV HND",UNE TV HND [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a0c2/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="UFC ACTION",UFC ACTION [45.185.163.75:8000]
@@ -2047,8 +2039,6 @@ http://45.185.163.75:8000/play/a0ay/index.m3u8
 http://45.185.163.75:8000/play/a06i/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="WARNER HD",WARNER HD [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a0dn/index.m3u8
-#EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Warner TV HD",Warner TV HD [45.185.163.75:8000]
-http://45.185.163.75:8000/play/a02f/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Willax",Willax [45.185.163.75:8000]
 http://45.185.163.75:8000/play/a05q/index.m3u8
 #EXTINF:-1 group-title="45.185.163.75:8000" tvg-name="Win",Win [45.185.163.75:8000]
@@ -2281,6 +2271,8 @@ http://115.42.65.142:8000/play/a02d/index.m3u8
 http://115.42.65.142:8000/play/a00z/index.m3u8
 #EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",Sab TV
 http://115.42.65.142:8000/play/a03l/index.m3u8
+#EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",Sindh TV
+http://115.42.65.142:8000/play/a00y/index.m3u8
 #EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",Sindh TV 2nd
 http://115.42.65.142:8000/play/a02h/index.m3u8
 #EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",Sindh News 2nd
@@ -2309,6 +2301,8 @@ http://115.42.65.142:8000/play/a047/index.m3u8
 http://115.42.65.142:8000/play/a02j/index.m3u8
 #EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",Unknown 85
 http://115.42.65.142:8000/play/a04f/index.m3u8
+#EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",VSH
+http://115.42.65.142:8000/play/a01e/index.m3u8
 #EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",WAQT NEWS HD
 http://115.42.65.142:8000/play/a01k/index.m3u8
 #EXTINF:-1 group-title="india_new_115.42.65.142_8000.m3u",WASEB
@@ -2471,8 +2465,6 @@ http://186.33.1.71:8000/play/a0jj/index.m3u8
 http://186.33.1.71:8000/play/a0h5/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Canal 7 - GUA
 http://186.33.1.71:8000/play/a0h4/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Canal Antigua - GUA
-http://186.33.1.71:8000/play/a0h2/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Canal Azteca - GUA
 http://186.33.1.71:8000/play/a0h3/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Canal Guatevision - GUA
@@ -2487,6 +2479,8 @@ http://186.33.1.71:8000/play/a02r/index.m3u8
 http://186.33.1.71:8000/play/a0hk/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",La voz de Maria
 http://186.33.1.71:8000/play/a0id/index.m3u8
+#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",RHEMA TV
+http://186.33.1.71:8000/play/a0iw/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Azteca Deportes
 http://186.33.1.71:8000/play/a05t/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Sembrador
@@ -2497,16 +2491,12 @@ http://186.33.1.71:8000/play/a05g/index.m3u8
 http://186.33.1.71:8000/play/a05h/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Claro Sports 3 HD
 http://186.33.1.71:8000/play/a05i/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",ESPN  4 HD
-http://186.33.1.71:8000/play/a0gl/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",ESPN 2 HD
 http://186.33.1.71:8000/play/a0ki/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",ESPN 3 HD
 http://186.33.1.71:8000/play/a0kh/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",ESPN 5 HD
 http://186.33.1.71:8000/play/a0ix/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",ESPN 6 HD
-http://186.33.1.71:8000/play/a0kj/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",ESPN HD
 http://186.33.1.71:8000/play/a0kg/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Latin America Sport
@@ -2533,8 +2523,6 @@ http://186.33.1.71:8000/play/a05w/index.m3u8
 http://186.33.1.71:8000/play/a0kn/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",El Gourmet
 http://186.33.1.71:8000/play/a04v/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Discovery World HD
-http://186.33.1.71:8000/play/a0kp/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",DISCOVERY THEATHER HD
 http://186.33.1.71:8000/play/a0hv/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",HBO HD
@@ -2543,8 +2531,6 @@ http://186.33.1.71:8000/play/a0l2/index.m3u8
 http://186.33.1.71:8000/play/a0l5/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",HBO XTREME HD
 http://186.33.1.71:8000/play/a0l6/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",HBO Plus HD
-http://186.33.1.71:8000/play/a0l4/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",FX HD
 http://186.33.1.71:8000/play/a0gw/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Discovery Turbo
@@ -2579,8 +2565,6 @@ http://186.33.1.71:8000/play/a0i3/index.m3u8
 http://186.33.1.71:8000/play/a0gu/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",AXN HD
 http://186.33.1.71:8000/play/a0iy/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",CINE PREMIUM HD
-http://186.33.1.71:8000/play/a0kl/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",DHE HD
 http://186.33.1.71:8000/play/a0gy/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Animal Planet HD
@@ -2615,8 +2599,6 @@ http://186.33.1.71:8000/play/a00x/index.m3u8
 http://186.33.1.71:8000/play/a0gb/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Nat Geo HD
 http://186.33.1.71:8000/play/a0kk/index.m3u8
-#EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",SPACE HD
-http://186.33.1.71:8000/play/a0iz/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",TCM
 http://186.33.1.71:8000/play/a0jw/index.m3u8
 #EXTINF:-1 group-title="new_186.33.1.71_8000_playlist.m3u.m3u",Star TVE HD
@@ -2733,6 +2715,8 @@ http://110.39.15.114:8000/play/a060/index.m3u8
 http://110.39.15.114:8000/play/a03o/index.m3u8
 #EXTINF:-1 group-title="110.39.15.114",Plan B HD
 http://110.39.15.114:8000/play/a05d/index.m3u8
+#EXTINF:-1 group-title="110.39.15.114",TLC HD
+http://110.39.15.114:8000/play/a039/index.m3u8
 #EXTINF:-1 group-title="110.39.15.114",RTG TV
 http://110.39.15.114:8000/play/a05n/index.m3u8
 #EXTINF:-1 group-title="110.39.15.114",Ocean
@@ -2767,168 +2751,6 @@ http://110.39.15.114:8000/play/a04y/index.m3u8
 http://110.39.15.114:8000/play/a04r/index.m3u8
 #EXTINF:-1 group-title="103.76.111.178",kids_zone (raw TS)
 http://103.76.111.180:8000/play/a08t
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",AXN HD
-http://111.88.7.92:8000/play/a04r/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Animal Planet Poland HD
-http://111.88.7.92:8000/play/a00z/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",BBC Brit
-http://111.88.7.92:8000/play/a00u/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",BBC CBeebies
-http://111.88.7.92:8000/play/a047/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",BBC FIRST
-http://111.88.7.92:8000/play/a009/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",BBC Earth HD
-http://111.88.7.92:8000/play/a00a/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",BBC Lifestyle HD
-http://111.88.7.92:8000/play/a00w/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",CNNI EMEA HD
-http://111.88.7.92:8000/play/a05p/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Cartoon Network Poland HD
-http://111.88.7.92:8000/play/a02j/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Cinemax 2 HD
-http://111.88.7.92:8000/play/a01l/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Cartoonito Poland HD
-http://111.88.7.92:8000/play/a02i/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Discovery Life
-http://111.88.7.92:8000/play/a014/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Disney Junior
-http://111.88.7.92:8000/play/a00o/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Extreme Sports HD
-http://111.88.7.92:8000/play/a00l/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Eurosport 2 Poland HD
-http://111.88.7.92:8000/play/a01i/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",FX HD
-http://111.88.7.92:8000/play/a04b/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Eurosport 1 Poland HD
-http://111.88.7.92:8000/play/a043/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Fox Comedy HD
-http://111.88.7.92:8000/play/a01n/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",HBO 2
-http://111.88.7.92:8000/play/a04x/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",HBO 3
-http://111.88.7.92:8000/play/a04y/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",HBO HD
-http://111.88.7.92:8000/play/a03x/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",National Geographic Wild HD
-http://111.88.7.92:8000/play/a04w/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",ID Poland HD
-http://111.88.7.92:8000/play/a010/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Nat Geo People HD
-http://111.88.7.92:8000/play/a00k/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",SciFi HD
-http://111.88.7.92:8000/play/a00c/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Science Poland HD
-http://111.88.7.92:8000/play/a044/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",TLC Poland HD
-http://111.88.7.92:8000/play/a013/index.m3u8
-#EXTINF:-1 group-title="new_111.88.7.92_8000_playlist.m3u.m3u",Turbo Xtra Poland HD
-http://111.88.7.92:8000/play/a045/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",AASTHA
-http://103.147.87.152:18008/play/a06s/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ARYDigitalAsia HD
-http://103.147.87.152:18008/play/a05k/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",A SportsHD
-http://103.147.87.152:18008/play/a05s/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",APlus Pakistan
-http://103.147.87.152:18008/play/a05d/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ARYMusik
-http://103.147.87.152:18008/play/a05o/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ARYNewsAsia
-http://103.147.87.152:18008/play/a05r/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ARYQTV
-http://103.147.87.152:18008/play/a05n/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ARYZindagi
-http://103.147.87.152:18008/play/a05i/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",AUR TV
-http://103.147.87.152:18008/play/a05h/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Bhojpuri Cinema
-http://103.147.87.152:18008/play/a065/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Big Magic
-http://103.147.87.152:18008/play/a06o/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",B4U KADAK
-http://103.147.87.152:18008/play/a06p/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",COLORS CINEPLEX SUPERHITS
-http://103.147.87.152:18008/play/a06l/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",COLORS RISHTEY
-http://103.147.87.152:18008/play/a06x/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",DD Sahyadri
-http://103.147.87.152:18008/play/a05y/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",DD Punjabi
-http://103.147.87.152:18008/play/a05x/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Cineplex Bollywood
-http://103.147.87.152:18008/play/a06a/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",DD Tamil
-http://103.147.87.152:18008/play/a05w/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",FILAMCHI BHOJPURI
-http://103.147.87.152:18008/play/a06t/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Fakt Marathi
-http://103.147.87.152:18008/play/a05z/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Dangal
-http://103.147.87.152:18008/play/a064/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Dangal 2
-http://103.147.87.152:18008/play/a06k/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",GOLDMINES MOVIES
-http://103.147.87.152:18008/play/a06z/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Geo News
-http://103.147.87.152:18008/play/a196/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Geo Tez
-http://103.147.87.152:18008/play/a19a/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Geo Tez
-http://103.147.87.152:18008/play/a08t/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Geo News
-http://103.147.87.152:18008/play/a08r/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Goldmines
-http://103.147.87.152:18008/play/a068/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Goldmines Bollywood
-http://103.147.87.152:18008/play/a06b/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",MANORANJAN GRAND
-http://103.147.87.152:18008/play/a05u/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Manoranjan Movies
-http://103.147.87.152:18008/play/a06n/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Manoranjan TV
-http://103.147.87.152:18008/play/a06q/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",PTV-Global
-http://103.147.87.152:18008/play/a08e/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",PAKISTAN TV
-http://103.147.87.152:18008/play/a08g/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",PTV-Home
-http://103.147.87.152:18008/play/a08c/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",PTV-NEWS HD
-http://103.147.87.152:18008/play/a08d/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Play TV
-http://103.147.87.152:18008/play/a05f/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",SHEMAROO TV
-http://103.147.87.152:18008/play/a063/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",SANSAD  TV (RAJYA SABHA)
-http://103.147.87.152:18008/play/a062/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",SANSAD TV
-http://103.147.87.152:18008/play/a061/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",STAR UTSAV
-http://103.147.87.152:18008/play/a060/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",SONY PAL
-http://103.147.87.152:18008/play/a06m/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",SUN Neo
-http://103.147.87.152:18008/play/a067/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Sanskar TV
-http://103.147.87.152:18008/play/a071/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",TV9 Bharatvarsh
-http://103.147.87.152:18008/play/a06r/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",THE Q
-http://103.147.87.152:18008/play/a069/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Shemaroo JOSH
-http://103.147.87.152:18008/play/a070/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",TV2DAY
-http://103.147.87.152:18008/play/a05g/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",STAR UTSAV MOVIES
-http://103.147.87.152:18008/play/a05v/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",UNIQUE TV
-http://103.147.87.152:18008/play/a06u/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ZEE ANMOL CINEMA
-http://103.147.87.152:18008/play/a06v/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",ZEE NEWS
-http://103.147.87.152:18008/play/a06y/index.m3u8
-#EXTINF:-1 group-title="103.147.87.152:18008",Zee Biskope
-http://103.147.87.152:18008/play/a066/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",IPTV | PTV Sports HD
 http://103.31.103.218:4000/play/a01g/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",IPTV | Ten Sports HD
@@ -2951,22 +2773,14 @@ http://103.31.103.218:4000/play/a00t/index.m3u8
 http://103.31.103.218:4000/play/a014/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TEST
 http://103.31.103.218:4000/play/a01l/index.m3u8
-#EXTINF:-1 group-title="103.31.103.218:4000",TS | Discovery Turbo
-http://103.31.103.218:4000/play/a00h/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | Discovery HD
 http://103.31.103.218:4000/play/a00n/index.m3u8
-#EXTINF:-1 group-title="103.31.103.218:4000",TS | Disney Channel HD
-http://103.31.103.218:4000/play/a00e/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | Eurosports HD
 http://103.31.103.218:4000/play/a00l/index.m3u8
-#EXTINF:-1 group-title="103.31.103.218:4000",TS | MNX
-http://103.31.103.218:4000/play/a00g/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | MTV HD
 http://103.31.103.218:4000/play/a008/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | NatGeo HD
 http://103.31.103.218:4000/play/a00k/index.m3u8
-#EXTINF:-1 group-title="103.31.103.218:4000",TS | Movies Now HD
-http://103.31.103.218:4000/play/a00f/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | Sony BBC Earth HD
 http://103.31.103.218:4000/play/a00p/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | Sony Pix HD
@@ -2987,12 +2801,8 @@ http://103.31.103.218:4000/play/a01k/index.m3u8
 http://103.31.103.218:4000/play/a001/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | Star Sports 2 HD
 http://103.31.103.218:4000/play/a00s/index.m3u8
-#EXTINF:-1 group-title="103.31.103.218:4000",TS | TLC HD
-http://103.31.103.218:4000/play/a00i/index.m3u8
 #EXTINF:-1 group-title="103.31.103.218:4000",TS | Unite8 Sports 1 HD
 http://103.31.103.218:4000/play/a01m/index.m3u8
-#EXTINF:-1 group-title="103.31.103.218:4000",TS | Wild HD
-http://103.31.103.218:4000/play/a00j/index.m3u8
 #EXTINF:-1 group-title="111.119.160.92:8000",Venus_tv_76.6
 http://103.76.111.180:8000/play/a070
 #EXTINF:-1 group-title="113.192.47.107:7997",AD SPORTS 1
