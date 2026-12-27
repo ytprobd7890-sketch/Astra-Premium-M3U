@@ -1,5 +1,5 @@
 #EXTM3U
-# Astra server country: Peru (PE) - 235 live entries
+# Astra server country: Peru (PE) - 236 live entries
 # 🇵🇪 পেরু (PE)
 #EXTINF:-1 group-title="🇵🇪 পেরু (PE)" tvg-country="PE" tvg-name=24H,24H [186.148.196.100:8000]
 #EXTGRP:🇵🇪 পেরু (PE)
@@ -664,6 +664,9 @@ http://186.148.196.82:8001/play/a0ay
 #EXTINF:-1 group-title="🇵🇪 পেরু (PE)" tvg-country="PE" tvg-name="PANAMERICANA HD",PANAMERICANA HD [186.148.196.82:8001]
 #EXTGRP:🇵🇪 পেরু (PE)
 http://186.148.196.82:8001/play/a0a8
+#EXTINF:-1 group-title="🇵🇪 পেরু (PE)" tvg-country="PE" tvg-name="PASIONES HD",PASIONES HD [186.148.196.82:8001]
+#EXTGRP:🇵🇪 পেরু (PE)
+http://186.148.196.82:8001/play/pasiones
 #EXTINF:-1 group-title="🇵🇪 পেরু (PE)" tvg-country="PE" tvg-name="PBO HD",PBO HD [186.148.196.82:8001]
 #EXTGRP:🇵🇪 পেরু (PE)
 http://186.148.196.82:8001/play/a0aa
