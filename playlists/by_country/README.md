@@ -5,11 +5,11 @@
 | গ্রুপ | সার্ভার | এন্ট্রি | ফাইল |
 | --- | ---: | ---: | --- |
 | 🇧🇩 বাংলাদেশ (BD) | 1 | 1 | `BD_BANGLADESH.m3u` |
-| 🇪🇨 ইকুয়েডর (EC) | 2 | 179 | `EC_ECUADOR.m3u` |
-| 🇨🇴 কলম্বিয়া (CO) | 6 | 471 | `CO_COLOMBIA.m3u` |
-| 🇬🇹 গুয়াতেমালা (GT) | 1 | 104 | `GT_GUATEMALA.m3u` |
+| 🇪🇨 ইকুয়েডর (EC) | 2 | 174 | `EC_ECUADOR.m3u` |
+| 🇨🇴 কলম্বিয়া (CO) | 6 | 460 | `CO_COLOMBIA.m3u` |
+| 🇬🇹 গুয়াতেমালা (GT) | 1 | 122 | `GT_GUATEMALA.m3u` |
 | 🇵🇾 প্যারাগুয়ে (PY) | 1 | 71 | `PY_PARAGUAY.m3u` |
-| 🇵🇰 পাকিস্তান (PK) | 8 | 332 | `PK_PAKISTAN.m3u` |
+| 🇵🇰 পাকিস্তান (PK) | 7 | 330 | `PK_PAKISTAN.m3u` |
 | 🇵🇪 পেরু (PE) | 3 | 236 | `PE_PERU.m3u` |
 | 🇭🇳 হন্ডুরাস (HN) | 2 | 42 | `HN_HONDURAS.m3u` |
 
